@@ -1,0 +1,10 @@
+src/components/AgentFinder/AgentFinder.tsx
+src/components/AgentFinder/AgentCard.tsx
+src/components/AgentFinder/filters/AvailabilityFilter.tsx
+src/components/AgentFinder/filters/SkillsFilter.tsx
+src/components/AgentFinder/filters/TeamsFilter.tsx
+src/components/AgentFinder/AgentGrid.tsx
+src/components/AgentFinder/EmptyState.tsx
+src/components/AgentFinder/ErrorState.tsx
+src/components/AgentFinder/FilterPanel.tsx
+src/components/AgentFinder/SearchBar.tsx
